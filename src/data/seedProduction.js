@@ -1,0 +1,62 @@
+export const seedProduction = [
+  {
+    id: 1, batchNo: 'B-2026-101', product: 'Vanilla Scoop', date: '2026-12-18',
+    inputKg: 200, outputUnits: 380, wastage: 4, status: 'Completed',
+    storageLocation: 'Cold Room A',
+    packagingId: 1, packagingName: '500ml Single Tub', packagingQty: 380,
+    rawMaterialsUsed: [
+      { materialId: 1, name: 'Full Cream Milk', qty: 120 },
+      { materialId: 3, name: 'Sugar', qty: 40 },
+      { materialId: 4, name: 'Vanilla Essence', qty: 2 },
+    ],
+    stockApplied: true,
+    notes: 'Standard batch, no issues.',
+  },
+  {
+    id: 2, batchNo: 'B-2026-102', product: 'Mango Scoop', date: '2026-12-19',
+    inputKg: 180, outputUnits: 340, wastage: 6, status: 'Completed',
+    storageLocation: 'Cold Room B',
+    packagingId: 1, packagingName: '500ml Single Tub', packagingQty: 340,
+    rawMaterialsUsed: [
+      { materialId: 1, name: 'Full Cream Milk', qty: 100 },
+      { materialId: 5, name: 'Mango Pulp', qty: 35 },
+      { materialId: 3, name: 'Sugar', qty: 30 },
+    ],
+    stockApplied: true,
+    notes: 'Slight colour variation — flagged to QC.',
+  },
+  {
+    id: 3, batchNo: 'B-2026-103', product: 'Chocolate Scoop', date: '2026-12-20',
+    inputKg: 150, outputUnits: 280, wastage: 12, status: 'In Progress',
+    storageLocation: 'Freezer 1',
+    packagingId: 1, packagingName: '500ml Single Tub', packagingQty: 280,
+    rawMaterialsUsed: [
+      { materialId: 1, name: 'Full Cream Milk', qty: 90 },
+      { materialId: 6, name: 'Cocoa Powder', qty: 12 },
+    ],
+    stockApplied: false,
+    notes: 'Waiting on final freeze cycle.',
+  },
+  {
+    id: 4, batchNo: 'B-2026-104', product: 'Mango Kulfi', date: '2026-12-21',
+    inputKg: 120, outputUnits: 1000, wastage: 8, status: 'Completed',
+    storageLocation: 'Cold Room B',
+    packagingId: 4, packagingName: 'Kulfi Carry Bag (24 pcs)', packagingQty: 42,
+    rawMaterialsUsed: [
+      { materialId: 1, name: 'Full Cream Milk', qty: 80 },
+      { materialId: 5, name: 'Mango Pulp', qty: 20 },
+      { materialId: 3, name: 'Sugar', qty: 20 },
+    ],
+    stockApplied: true,
+    notes: 'High yield — kulfi moulds ran well.',
+  },
+  {
+    id: 5, batchNo: 'B-2026-105', product: 'Strawberry Scoop', date: '2026-12-22',
+    inputKg: 100, outputUnits: 0, wastage: 0, status: 'Draft',
+    storageLocation: 'Cold Room A',
+    packagingId: 1, packagingName: '500ml Single Tub', packagingQty: 0,
+    rawMaterialsUsed: [],
+    stockApplied: false,
+    notes: 'Planned for tomorrow morning.',
+  },
+];
